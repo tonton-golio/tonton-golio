@@ -8,6 +8,7 @@ MSc in Computational Physics, University of Copenhagen. Based in Copenhagen.
 
 - [Koala Brain](https://koalabrain.org) - 190+ interactive computational physics and ML simulations from my master's at UCPH.
 - [Simply Autonomous](https://autonomous.simply.tv) - Simply TV's public showcase and challenge site for autonomous AI.
+- [Meeting Recorder](https://github.com/tonton-golio/meeting-recorder/releases/tag/v1.0.0) - Open-source macOS menu-bar app for local-first meeting recording, on-device transcription, and speaker identification (v1.0.0 DMG).
 
 ## Links
 
